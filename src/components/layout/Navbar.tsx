@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Menu, X, Sparkles } from 'lucide-react'
+import { Menu, X, BrainCircuit } from 'lucide-react'
 import { Button } from '@/components/ui'
 import { useScrollPosition } from '@/hooks/useScrollPosition'
 import { navigationLinks } from '@/data/content'
@@ -38,9 +38,11 @@ export function Navbar() {
           {/* Logo */}
           <a href="#" className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-              <Sparkles className="w-4 h-4 text-white" />
+              <BrainCircuit className="w-4 h-4 text-white" />
             </div>
-            <span className="font-semibold text-lg text-slate-900">AI Consult</span>
+            <span className="font-bold text-lg tracking-tight text-grey-900">
+                AI<span className="text-blue-500">Hub</span>Nexus
+            </span>
           </a>
 
           {/* Desktop Navigation */}

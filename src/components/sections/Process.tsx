@@ -14,7 +14,7 @@ export function Process() {
   const { ref, isInView } = useInView(0.1)
 
   return (
-    <Section alternate>
+    <Section id="process" alternate>
       <motion.div
         ref={ref}
         initial={{ opacity: 0, y: 20 }}

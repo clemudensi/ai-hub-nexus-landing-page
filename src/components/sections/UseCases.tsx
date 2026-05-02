@@ -17,7 +17,7 @@ export function UseCases() {
   const { ref, isInView } = useInView(0.1)
 
   return (
-    <Section>
+    <Section id="use-cases">
       <motion.div
         ref={ref}
         initial={{ opacity: 0, y: 20 }}

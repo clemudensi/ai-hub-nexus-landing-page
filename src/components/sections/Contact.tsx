@@ -1,43 +1,33 @@
-import { useState, FormEvent } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Send, CheckCircle } from 'lucide-react'
+import { Send, CheckCircle, AlertCircle } from 'lucide-react'
 import { Section, Button } from '@/components/ui'
 import { useInView } from '@/hooks/useInView'
 
-interface FormData {
-  name: string
-  email: string
-  company: string
-  message: string
-}
+type FormStatus = 'idle' | 'submitting' | 'success' | 'error'
 
 export function Contact() {
   const { ref, isInView } = useInView(0.1)
-  const [formData, setFormData] = useState<FormData>({
-    name: '',
-    email: '',
-    company: '',
-    message: '',
-  })
-  const [isSubmitting, setIsSubmitting] = useState(false)
-  const [isSubmitted, setIsSubmitted] = useState(false)
+  const [status, setStatus] = useState<FormStatus>('idle')
 
-  const handleSubmit = async (e: FormEvent) => {
-    e.preventDefault()
-    setIsSubmitting(true)
+  const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
+    setStatus('submitting')
     
-    // Simulate form submission
-    await new Promise(resolve => setTimeout(resolve, 1500))
-    
-    setIsSubmitting(false)
-    setIsSubmitted(true)
-  }
+    const formData = new FormData(event.currentTarget)
+    formData.append("access_key", import.meta.env.VITE_WEB3FORMS_ACCESS_KEY)
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData(prev => ({
-      ...prev,
-      [e.target.name]: e.target.value,
-    }))
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      })
+
+      const data = await response.json()
+      setStatus(data.success ? 'success' : 'error')
+    } catch {
+      setStatus('error')
+    }
   }
 
   return (
@@ -59,7 +49,7 @@ export function Contact() {
           </p>
         </div>
 
-        {isSubmitted ? (
+        {status === 'success' ? (
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -75,8 +65,24 @@ export function Contact() {
               Thank you for reaching out. Our team will contact you shortly to discuss your AI needs.
             </p>
           </motion.div>
+        ) : status === 'error' ? (
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            className="bg-white rounded-2xl p-8 border border-red-200 text-center"
+          >
+            <div className="w-16 h-16 rounded-full bg-red-100 flex items-center justify-center mx-auto mb-4">
+              <AlertCircle className="w-8 h-8 text-red-600" />
+            </div>
+            <h3 className="text-xl font-semibold text-slate-900 mb-2">
+              Something Went Wrong
+            </h3>
+            <p className="text-slate-600">
+              Please try again or contact us directly at info@aihubnexus.com
+            </p>
+          </motion.div>
         ) : (
-          <form onSubmit={handleSubmit} className="space-y-6">
+          <form onSubmit={onSubmit} className="space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-2">
@@ -86,8 +92,6 @@ export function Contact() {
                   type="text"
                   id="name"
                   name="name"
-                  value={formData.name}
-                  onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="John Smith"
@@ -101,8 +105,6 @@ export function Contact() {
                   type="email"
                   id="email"
                   name="email"
-                  value={formData.email}
-                  onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="john@company.com"
@@ -112,15 +114,12 @@ export function Contact() {
 
             <div>
               <label htmlFor="company" className="block text-sm font-medium text-slate-700 mb-2">
-                Company Name
+                Company Name <span className="text-slate-400">(optional)</span>
               </label>
               <input
                 type="text"
                 id="company"
                 name="company"
-                value={formData.company}
-                onChange={handleChange}
-                required
                 className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                 placeholder="Acme Corporation"
               />
@@ -128,22 +127,26 @@ export function Contact() {
 
             <div>
               <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-2">
-                How Can We Help?
+                How Can We Help? <span className="text-slate-400">(min. 50 characters)</span>
               </label>
               <textarea
                 id="message"
                 name="message"
-                value={formData.message}
-                onChange={handleChange}
                 required
+                minLength={50}
                 rows={4}
                 className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
                 placeholder="Tell us about your business challenges and how we can help..."
               />
             </div>
 
-            <Button type="submit" size="lg" className="w-full gap-2" disabled={isSubmitting}>
-              {isSubmitting ? (
+            <Button 
+              type="submit" 
+              size="lg" 
+              className="w-full gap-2" 
+              disabled={status === 'submitting'}
+            >
+              {status === 'submitting' ? (
                 <>
                   <span className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
                   Sending...
