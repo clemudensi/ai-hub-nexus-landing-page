@@ -3,7 +3,7 @@ import { navigationLinks, services } from '@/data/content'
 
 export function Footer() {
   return (
-    <footer className="bg-surface border-t border-surface-light">
+    <footer className="bg-slate-100 border-t border-slate-200">
       <div className="max-w-6xl mx-auto px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Company Info */}
@@ -12,22 +12,22 @@ export function Footer() {
               <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
                 <Sparkles className="w-4 h-4 text-white" />
               </div>
-              <span className="font-semibold text-lg text-text-primary">AI Consult</span>
+              <span className="font-semibold text-lg text-slate-900">AI Consult</span>
             </div>
-            <p className="text-text-secondary text-sm leading-relaxed mb-6">
+            <p className="text-slate-600 text-sm leading-relaxed mb-6">
               Transforming businesses through intelligent AI solutions. We help you harness the power of artificial intelligence to drive growth and efficiency.
             </p>
             <div className="flex gap-4">
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-surface-light flex items-center justify-center text-text-secondary hover:text-primary hover:bg-primary/10 transition-colors"
+                className="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-slate-500 hover:text-primary hover:shadow-md transition-colors border border-slate-200"
                 aria-label="LinkedIn"
               >
                 <LinkIcon className="w-4 h-4" />
               </a>
               <a
                 href="#"
-                className="w-10 h-10 rounded-lg bg-surface-light flex items-center justify-center text-text-secondary hover:text-primary hover:bg-primary/10 transition-colors"
+                className="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-slate-500 hover:text-primary hover:shadow-md transition-colors border border-slate-200"
                 aria-label="Twitter"
               >
                 <LinkIcon className="w-4 h-4" />
@@ -37,13 +37,13 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-text-primary mb-4">Quick Links</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">Quick Links</h4>
             <ul className="space-y-3">
               {navigationLinks.map((link) => (
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-text-secondary hover:text-primary transition-colors text-sm"
+                    className="text-slate-600 hover:text-primary transition-colors text-sm"
                   >
                     {link.label}
                   </a>
@@ -54,13 +54,13 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-semibold text-text-primary mb-4">Services</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">Services</h4>
             <ul className="space-y-3">
               {services.slice(0, 4).map((service) => (
                 <li key={service.title}>
                   <a
                     href="#services"
-                    className="text-text-secondary hover:text-primary transition-colors text-sm"
+                    className="text-slate-600 hover:text-primary transition-colors text-sm"
                   >
                     {service.title}
                   </a>
@@ -71,13 +71,13 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold text-text-primary mb-4">Contact</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">Contact</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
                 <a
                   href="mailto:hello@aiconsult.com"
-                  className="text-text-secondary hover:text-primary transition-colors text-sm"
+                  className="text-slate-600 hover:text-primary transition-colors text-sm"
                 >
                   hello@aiconsult.com
                 </a>
@@ -86,14 +86,14 @@ export function Footer() {
                 <Phone className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
                 <a
                   href="tel:+1234567890"
-                  className="text-text-secondary hover:text-primary transition-colors text-sm"
+                  className="text-slate-600 hover:text-primary transition-colors text-sm"
                 >
                   +1 (234) 567-890
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
-                <span className="text-text-secondary text-sm">
+                <span className="text-slate-600 text-sm">
                   123 Innovation Street<br />
                   San Francisco, CA 94102
                 </span>
@@ -103,15 +103,15 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-surface-light flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-text-secondary text-sm">
+        <div className="mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4">
+          <p className="text-slate-500 text-sm">
             © {new Date().getFullYear()} AI Consult. All rights reserved.
           </p>
           <div className="flex gap-6">
-            <a href="#" className="text-text-secondary hover:text-primary transition-colors text-sm">
+            <a href="#" className="text-slate-500 hover:text-primary transition-colors text-sm">
               Privacy Policy
             </a>
-            <a href="#" className="text-text-secondary hover:text-primary transition-colors text-sm">
+            <a href="#" className="text-slate-500 hover:text-primary transition-colors text-sm">
               Terms of Service
             </a>
           </div>

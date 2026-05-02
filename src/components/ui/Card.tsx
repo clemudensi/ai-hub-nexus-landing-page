@@ -11,7 +11,7 @@ export function Card({ children, className, hover = true }: CardProps) {
   return (
     <div
       className={cn(
-        'bg-surface border border-surface-light rounded-2xl p-6 lg:p-8',
+        'bg-white border border-slate-200 rounded-2xl p-6 lg:p-8 shadow-sm',
         hover && 'card-hover cursor-pointer',
         className
       )}

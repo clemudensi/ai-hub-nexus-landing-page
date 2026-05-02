@@ -51,10 +51,10 @@ export function Contact() {
       >
         <div className="text-center mb-12">
           <span className="text-primary font-medium text-sm uppercase tracking-wider">Contact Us</span>
-          <h2 className="text-3xl md:text-4xl font-bold text-text-primary mt-2">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">
             Ready to Transform Your Business?
           </h2>
-          <p className="text-text-secondary mt-4">
+          <p className="text-slate-600 mt-4">
             Let's discuss how AI can revolutionize your operations. Fill out the form below and we'll get back to you within 24 hours.
           </p>
         </div>
@@ -63,15 +63,15 @@ export function Contact() {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="bg-surface rounded-2xl p-8 border border-surface-light text-center"
+            className="bg-white rounded-2xl p-8 border border-slate-200 text-center"
           >
-            <div className="w-16 h-16 rounded-full bg-accent/20 flex items-center justify-center mx-auto mb-4">
-              <CheckCircle className="w-8 h-8 text-accent" />
+            <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4">
+              <CheckCircle className="w-8 h-8 text-green-600" />
             </div>
-            <h3 className="text-xl font-semibold text-text-primary mb-2">
+            <h3 className="text-xl font-semibold text-slate-900 mb-2">
               Message Sent Successfully!
             </h3>
-            <p className="text-text-secondary">
+            <p className="text-slate-600">
               Thank you for reaching out. Our team will contact you shortly to discuss your AI needs.
             </p>
           </motion.div>
@@ -79,7 +79,7 @@ export function Contact() {
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
-                <label htmlFor="name" className="block text-sm font-medium text-text-primary mb-2">
+                <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-2">
                   Full Name
                 </label>
                 <input
@@ -89,12 +89,12 @@ export function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-background border border-surface-light text-text-primary placeholder-text-secondary/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                  className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="John Smith"
                 />
               </div>
               <div>
-                <label htmlFor="email" className="block text-sm font-medium text-text-primary mb-2">
+                <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-2">
                   Email Address
                 </label>
                 <input
@@ -104,14 +104,14 @@ export function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl bg-background border border-surface-light text-text-primary placeholder-text-secondary/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                  className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                   placeholder="john@company.com"
                 />
               </div>
             </div>
 
             <div>
-              <label htmlFor="company" className="block text-sm font-medium text-text-primary mb-2">
+              <label htmlFor="company" className="block text-sm font-medium text-slate-700 mb-2">
                 Company Name
               </label>
               <input
@@ -121,13 +121,13 @@ export function Contact() {
                 value={formData.company}
                 onChange={handleChange}
                 required
-                className="w-full px-4 py-3 rounded-xl bg-background border border-surface-light text-text-primary placeholder-text-secondary/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
+                className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
                 placeholder="Acme Corporation"
               />
             </div>
 
             <div>
-              <label htmlFor="message" className="block text-sm font-medium text-text-primary mb-2">
+              <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-2">
                 How Can We Help?
               </label>
               <textarea
@@ -137,7 +137,7 @@ export function Contact() {
                 onChange={handleChange}
                 required
                 rows={4}
-                className="w-full px-4 py-3 rounded-xl bg-background border border-surface-light text-text-primary placeholder-text-secondary/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
+                className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
                 placeholder="Tell us about your business challenges and how we can help..."
               />
             </div>

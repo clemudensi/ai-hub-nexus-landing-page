@@ -17,7 +17,7 @@
   }
   
   ::selection {
-    @apply bg-primary/30 text-text-primary;
+    @apply bg-primary/20 text-text-primary;
   }
 }
 
@@ -27,7 +27,7 @@
   }
   
   .glow-effect {
-    box-shadow: 0 0 40px rgba(99, 102, 241, 0.3);
+    box-shadow: 0 0 40px rgba(99, 102, 241, 0.2);
   }
   
   .card-hover {
@@ -36,7 +36,7 @@
   
   .card-hover:hover {
     @apply transform -translate-y-1;
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 30px rgba(99, 102, 241, 0.1);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08), 0 0 20px rgba(99, 102, 241, 0.08);
   }
 }
 

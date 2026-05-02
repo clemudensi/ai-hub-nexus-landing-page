@@ -6,12 +6,12 @@ import {
   UseCases,
   Process,
 //   Testimonials,
-//   Contact,
+  Contact,
 } from '@/components/sections'
 
 function App() {
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       <Navbar />
       <main>
         <Hero />
@@ -19,8 +19,8 @@ function App() {
         <Benefits />
         <UseCases />
         <Process />
-        {/* <Testimonials />
-        <Contact /> */}
+        {/* <Testimonials /> */}
+        <Contact />
       </main>
       <Footer />
     </div>

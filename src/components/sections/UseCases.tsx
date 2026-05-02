@@ -17,7 +17,7 @@ export function UseCases() {
   const { ref, isInView } = useInView(0.1)
 
   return (
-    <Section id="use-cases">
+    <Section>
       <motion.div
         ref={ref}
         initial={{ opacity: 0, y: 20 }}
@@ -26,10 +26,10 @@ export function UseCases() {
         className="text-center mb-12"
       >
         <span className="text-primary font-medium text-sm uppercase tracking-wider">Industries</span>
-        <h2 className="text-3xl md:text-4xl font-bold text-text-primary mt-2">
+        <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">
           AI Solutions for Every Industry
         </h2>
-        <p className="text-text-secondary mt-4 max-w-2xl mx-auto">
+        <p className="text-slate-600 mt-4 max-w-2xl mx-auto">
           We've helped businesses across diverse sectors harness the power of AI to solve unique challenges.
         </p>
       </motion.div>
@@ -43,17 +43,17 @@ export function UseCases() {
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-surface rounded-xl p-6 border border-surface-light hover:border-primary/50 transition-all duration-300 group cursor-pointer"
+              className="bg-white rounded-xl p-6 border border-slate-200 hover:border-primary/50 hover:shadow-md transition-all duration-300 group cursor-pointer"
             >
               <div className="flex items-start gap-4">
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                <div className="w-12 h-12 rounded-lg bg-indigo-50 flex items-center justify-center flex-shrink-0 group-hover:bg-indigo-100 transition-colors">
                   {IconComponent && <IconComponent className="w-6 h-6 text-primary" />}
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-text-primary mb-1">
+                  <h3 className="text-lg font-semibold text-slate-900 mb-1">
                     {useCase.name}
                   </h3>
-                  <p className="text-sm text-text-secondary">
+                  <p className="text-sm text-slate-600">
                     {useCase.description}
                   </p>
                 </div>
