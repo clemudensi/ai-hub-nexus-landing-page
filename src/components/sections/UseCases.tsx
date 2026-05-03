@@ -3,6 +3,7 @@ import { Building2, TrendingUp, ShoppingCart, Factory, Truck, Headphones } from 
 import { Section } from '@/components/ui'
 import { useInView } from '@/hooks/useInView'
 import { useCases } from '@/data/content'
+import { useTranslation } from 'react-i18next'
 
 const iconMap: Record<string, typeof Building2> = {
   Healthcare: Building2,
@@ -15,6 +16,7 @@ const iconMap: Record<string, typeof Building2> = {
 
 export function UseCases() {
   const { ref, isInView } = useInView(0.1)
+  const { t } = useTranslation()
 
   return (
     <Section id="use-cases">
@@ -25,21 +27,21 @@ export function UseCases() {
         transition={{ duration: 0.5 }}
         className="text-center mb-12"
       >
-        <span className="text-primary font-medium text-sm uppercase tracking-wider">Industries</span>
+        <span className="text-primary font-medium text-sm uppercase tracking-wider">{t('useCases.label')}</span>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">
-          AI Solutions for Every Industry
+          {t('useCases.title')}
         </h2>
         <p className="text-slate-600 mt-4 max-w-2xl mx-auto">
-          We've helped businesses across diverse sectors harness the power of AI to solve unique challenges.
+          {t('useCases.description')}
         </p>
       </motion.div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         {useCases.map((useCase, index) => {
-          const IconComponent = iconMap[useCase.name]
+          const IconComponent = iconMap[useCase.nameKey]
           return (
             <motion.div
-              key={useCase.name}
+              key={useCase.nameKey}
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.5, delay: index * 0.1 }}
@@ -51,10 +53,10 @@ export function UseCases() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold text-slate-900 mb-1">
-                    {useCase.name}
+                    {t(`useCaseTitles.${useCase.nameKey}`)}
                   </h3>
                   <p className="text-sm text-slate-600">
-                    {useCase.description}
+                    {t(useCase.descriptionKey)}
                   </p>
                 </div>
               </div>

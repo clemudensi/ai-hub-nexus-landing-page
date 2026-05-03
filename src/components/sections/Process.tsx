@@ -3,6 +3,7 @@ import { Search, Map, Rocket } from 'lucide-react'
 import { Section } from '@/components/ui'
 import { useInView } from '@/hooks/useInView'
 import { process } from '@/data/content'
+import { useTranslation } from 'react-i18next'
 
 const iconMap: Record<string, typeof Search> = {
   Search,
@@ -12,6 +13,7 @@ const iconMap: Record<string, typeof Search> = {
 
 export function Process() {
   const { ref, isInView } = useInView(0.1)
+  const { t } = useTranslation()
 
   return (
     <Section id="process" alternate>
@@ -22,12 +24,12 @@ export function Process() {
         transition={{ duration: 0.5 }}
         className="text-center mb-12"
       >
-        <span className="text-primary font-medium text-sm uppercase tracking-wider">How It Works</span>
+        <span className="text-primary font-medium text-sm uppercase tracking-wider">{t('process.label')}</span>
         <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">
-          Your Path to AI Success
+          {t('process.title')}
         </h2>
         <p className="text-slate-600 mt-4 max-w-2xl mx-auto">
-          Our proven methodology ensures smooth AI integration with measurable results at every stage.
+          {t('process.description')}
         </p>
       </motion.div>
 
@@ -40,7 +42,7 @@ export function Process() {
             const IconComponent = iconMap[step.icon]
             return (
               <motion.div
-                key={step.step}
+                key={step.titleKey}
                 initial={{ opacity: 0, y: 20 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
@@ -54,10 +56,10 @@ export function Process() {
                     {IconComponent && <IconComponent className="w-7 h-7 text-primary" />}
                   </div>
                   <h3 className="text-xl font-semibold text-slate-900 mb-2">
-                    {step.title}
+                    {t(`processTitles.${step.titleKey}`)}
                   </h3>
                   <p className="text-slate-600">
-                    {step.description}
+                    {t(step.descriptionKey)}
                   </p>
                 </div>
               </motion.div>

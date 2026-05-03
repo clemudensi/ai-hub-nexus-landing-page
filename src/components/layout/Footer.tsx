@@ -1,7 +1,10 @@
 import { BrainCircuit, Mail, Phone } from 'lucide-react'
 import { navigationLinks, services } from '@/data/content'
+import { useTranslation } from 'react-i18next'
 
 export function Footer() {
+  const { t } = useTranslation()
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     e.preventDefault()
     const element = document.querySelector(href)
@@ -31,7 +34,7 @@ export function Footer() {
               </span>
             </div>
             <p className="text-slate-600 text-sm leading-relaxed mb-6">
-              Transforming businesses through intelligent AI solutions. We help you harness the power of artificial intelligence to drive growth and efficiency.
+              {t('footer.description')}
             </p>
             <div className="flex gap-4">
               {/* LinkedIn */}
@@ -51,7 +54,7 @@ export function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold text-slate-900 mb-4">Quick Links</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">{t('footer.quickLinks')}</h4>
             <ul className="space-y-3">
               {navigationLinks.map((link) => (
                 <li key={link.href}>
@@ -60,7 +63,7 @@ export function Footer() {
                     onClick={(e) => handleNavClick(e, link.href)}
                     className="text-slate-600 hover:text-primary transition-colors text-sm cursor-pointer"
                   >
-                    {link.label}
+                    {t(link.labelKey)}
                   </a>
                 </li>
               ))}
@@ -69,16 +72,16 @@ export function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="font-semibold text-slate-900 mb-4">Services</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">{t('footer.services')}</h4>
             <ul className="space-y-3">
               {services.slice(0, 4).map((service) => (
-                <li key={service.title}>
+                <li key={service.titleKey}>
                   <a
                     href="#services"
                     onClick={(e) => handleNavClick(e, '#services')}
                     className="text-slate-600 hover:text-primary transition-colors text-sm cursor-pointer"
                   >
-                    {service.title}
+                    {t(`serviceTitles.${service.titleKey}`)}
                   </a>
                 </li>
               ))}
@@ -87,7 +90,7 @@ export function Footer() {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold text-slate-900 mb-4">Contact</h4>
+            <h4 className="font-semibold text-slate-900 mb-4">{t('footer.contact')}</h4>
             <ul className="space-y-3">
               <li className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
@@ -114,7 +117,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-slate-200 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} AIHubNexus. All rights reserved.
+            © {new Date().getFullYear()} AIHubNexus. {t('footer.copyright')}
           </p>
         </div>
       </div>

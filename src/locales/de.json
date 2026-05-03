@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "services": "Leistungen",
+    "whyAI": "Warum KI",
+    "industries": "Branchen",
+    "process": "Prozess",
+    "contact": "Kontakt",
+    "getStarted": "Jetzt starten"
+  },
+  "hero": {
+    "badge": "Transformieren Sie Unternehmen mit intelligenten KI-Lösungen",
+    "title": "Erschließen Sie die Kraft von",
+    "titleHighlight": "Künstlicher Intelligenz",
+    "subtitle": "für Ihr Unternehmen",
+    "description": "Wir helfen Unternehmen jeder Größe, KI-Lösungen zu integrieren, die Effizienz steigern, Kosten senken und neue Wachstumsmöglichkeiten erschließen.",
+    "cta": "Starten Sie Ihre KI-Reise",
+    "viewServices": "Unsere Leistungen ansehen"
+  },
+  "services": {
+    "label": "Unsere Leistungen",
+    "title": "Umfassende KI-Lösungen",
+    "description": "Von der Strategie bis zur Umsetzung bieten wir KI-Beratungsleistungen, die auf Ihre geschäftlichen Bedürfnisse zugeschnitten sind."
+  },
+  "serviceTitles": {
+    "AI Strategy & Roadmap": "KI-Strategie & Roadmap",
+    "Custom AI Solutions": "Maßgeschneiderte KI-Lösungen",
+    "Data Analytics & Insights": "Datenanalyse & Erkenntnisse",
+    "Intelligent Automation": "Intelligente Automatisierung",
+    "AI Security & Compliance": "KI-Sicherheit & Compliance",
+    "Training & Enablement": "Schulung & Befähigung"
+  },
+  "serviceCards": {
+    "strategy": "Wir analysieren Ihre Geschäftsprozesse und erstellen eine umfassende KI-Adoptionsstrategie, die Ihre Ziele unterstützt und den ROI maximiert.",
+    "customSolutions": "Maßgeschneiderte Machine-Learning-Modelle und KI-Systeme, die speziell für Ihre einzigartigen geschäftlichen Herausforderungen und Anforderungen entwickelt werden.",
+    "analytics": "Transformieren Sie Rohdaten in verwertbare Erkenntnisse mit fortschrittlicher Analytik, prädiktiver Modellierung und Echtzeit-Dashboards.",
+    "automation": "Optimieren Sie Abläufe mit KI-gestützter Automatisierung, die wiederkehrende Aufgaben übernimmt und Ihr Team für strategische Arbeit freisetzt.",
+    "security": "Gewährleisten Sie, dass Ihre KI-Implementierungen Branchenstandards und Sicherheitsvorschriften mit unserem umfassenden Audit- und Compliance-Service erfüllen.",
+    "training": "Rüsten Sie Ihr Team mit dem Wissen und den Fähigkeiten aus, um KI-Tools effektiv durch praxisnahe Schulungsprogramme zu nutzen."
+  },
+  "benefits": {
+    "label": "Warum KI",
+    "title": "Messbarer Geschäftsnutzen",
+    "description": "Unsere KI-Lösungen liefern greifbare Ergebnisse, die sich direkt auf Ihren Umsatz auswirken."
+  },
+  "benefitTitles": {
+    "Average Cost Reduction": "Durchschnittliche Kostenreduzierung",
+    "Faster Decision Making": "Schnellere Entscheidungsfindung",
+    "Productivity Increase": "Produktivitätssteigerung",
+    "Project Success Rate": "Projekterfolgsrate"
+  },
+  "benefitCards": {
+    "costReduction": "Optimieren Sie Abläufe und reduzieren Sie Overhead mit intelligenter Automatisierung",
+    "fasterDecisions": "Echtzeit-Erkenntnisse ermöglichen schnelle, datengesteuerte Geschäftsentscheidungen",
+    "productivity": "Befähigen Sie Mitarbeiter mit KI-Tools, die ihre Fähigkeiten verbessern",
+    "successRate": "Unsere bewährte Methodik liefert konsistente, messbare Ergebnisse"
+  },
+  "useCases": {
+    "label": "Branchen",
+    "title": "KI-Lösungen für jede Branche",
+    "description": "Wir haben Unternehmen aus verschiedenen Sektoren geholfen, die Kraft der KI zu nutzen, um einzigartige Herausforderungen zu lösen."
+  },
+  "useCaseTitles": {
+    "Healthcare": "Gesundheitswesen",
+    "Finance": "Finanzen",
+    "Retail": "Einzelhandel",
+    "Manufacturing": "Fertigung",
+    "Logistics": "Logistik",
+    "Customer Service": "Kundenservice"
+  },
+  "useCaseCards": {
+    "healthcare": "Patientenoutcome-Prognose, Diagnoseunterstützung, operative Effizienz",
+    "finance": "Risikobewertung, Betrugserkennung, algorithmischer Handel, Kundenanalysen",
+    "retail": "Nachfrageprognose, personalisierte Empfehlungen, Bestandsoptimierung",
+    "manufacturing": "Qualitätskontrolle, vorausschauende Wartung, Lieferkettenoptimierung",
+    "logistics": "Routenoptimierung, Flottenmanagement, Lieferprognose",
+    "customerService": "KI-gestützte Chatbots, Stimmungsanalyse, Ticket-Routing"
+  },
+  "process": {
+    "label": "So funktioniert's",
+    "title": "Ihr Weg zum KI-Erfolg",
+    "description": "Unsere bewährte Methodik gewährleistet eine reibungslose KI-Integration mit messbaren Ergebnissen in jeder Phase."
+  },
+  "processTitles": {
+    "Discovery & Assessment": "Entdeckung & Bewertung",
+    "Strategy & Planning": "Strategie & Planung",
+    "Implementation & Growth": "Umsetzung & Wachstum"
+  },
+  "processCards": {
+    "discovery": "Wir tauchen tief in Ihr Unternehmen ein, um Herausforderungen, Chancen und Ziele zu verstehen.",
+    "strategy": "Entwickeln Sie eine maßgeschneiderte KI-Roadmap mit klaren Meilensteinen, Zeitplänen und Erfolgsmetriken.",
+    "implementation": "Führen Sie den Plan mit kontinuierlicher Überwachung, Optimierung und Teamtraining aus."
+  },
+  "contact": {
+    "label": "Kontaktieren Sie uns",
+    "title": "Bereit, Ihr Unternehmen zu transformieren?",
+    "description": "Lassen Sie uns besprechen, wie KI Ihre Abläufe revolutionieren kann. Füllen Sie das Formular aus und wir melden uns innerhalb von 24 Stunden.",
+    "name": "Vollständiger Name",
+    "namePlaceholder": "Max Mustermann",
+    "email": "E-Mail-Adresse",
+    "emailPlaceholder": "max@firma.de",
+    "company": "Firmenname",
+    "companyOptional": "(optional)",
+    "companyPlaceholder": "Beispiel GmbH",
+    "message": "Wie können wir helfen?",
+    "messageHint": "(min. 50 Zeichen)",
+    "messagePlaceholder": "Erzählen Sie uns von Ihren geschäftlichen Herausforderungen und wie wir helfen können...",
+    "submit": "Nachricht senden",
+    "sending": "Wird gesendet...",
+    "successTitle": "Nachricht erfolgreich gesendet!",
+    "successMessage": "Vielen Dank für Ihre Kontaktaufnahme. Unser Team wird Sie in Kürze kontaktieren, um Ihre KI-Bedürfnisse zu besprechen.",
+    "errorTitle": "Etwas ist schief gelaufen",
+    "errorMessage": "Bitte versuchen Sie es erneut oder kontaktieren Sie uns direkt unter info@aihubnexus.com"
+  },
+  "footer": {
+    "description": "Transformieren Sie Unternehmen durch intelligente KI-Lösungen. Wir helfen Ihnen, die Kraft der künstlichen Intelligenz zu nutzen, um Wachstum und Effizienz zu fördern.",
+    "quickLinks": "Schnellzugriff",
+    "services": "Leistungen",
+    "contact": "Kontakt",
+    "copyright": "Alle Rechte vorbehalten."
+  }
+}

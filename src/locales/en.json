@@ -1,0 +1,121 @@
+{
+  "nav": {
+    "services": "Services",
+    "whyAI": "Why AI",
+    "industries": "Industries",
+    "process": "Process",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "Transforming businesses with intelligent AI solutions",
+    "title": "Unlock the Power of",
+    "titleHighlight": "Artificial Intelligence",
+    "subtitle": "for Your Business",
+    "description": "We help businesses of all sizes integrate AI solutions that drive efficiency, reduce costs, and unlock new growth opportunities.",
+    "cta": "Start Your AI Journey",
+    "viewServices": "View Our Services"
+  },
+  "services": {
+    "label": "Our Services",
+    "title": "Comprehensive AI Solutions",
+    "description": "From strategy to implementation, we provide end-to-end AI consulting services tailored to your business needs."
+  },
+  "serviceTitles": {
+    "AI Strategy & Roadmap": "AI Strategy & Roadmap",
+    "Custom AI Solutions": "Custom AI Solutions",
+    "Data Analytics & Insights": "Data Analytics & Insights",
+    "Intelligent Automation": "Intelligent Automation",
+    "AI Security & Compliance": "AI Security & Compliance",
+    "Training & Enablement": "Training & Enablement"
+  },
+  "serviceCards": {
+    "strategy": "We analyze your business processes and create a comprehensive AI adoption strategy that aligns with your goals and maximizes ROI.",
+    "customSolutions": "Tailored machine learning models and AI systems designed specifically for your unique business challenges and requirements.",
+    "analytics": "Transform raw data into actionable insights with advanced analytics, predictive modeling, and real-time dashboards.",
+    "automation": "Streamline operations with AI-powered automation that handles repetitive tasks, freeing your team for strategic work.",
+    "security": "Ensure your AI implementations meet industry regulations and security standards with our comprehensive audit and compliance services.",
+    "training": "Equip your team with the knowledge and skills to leverage AI tools effectively through hands-on training programs."
+  },
+  "benefits": {
+    "label": "Why AI",
+    "title": "Measurable Business Impact",
+    "description": "Our AI solutions deliver tangible results that directly affect your bottom line."
+  },
+  "benefitTitles": {
+    "Average Cost Reduction": "Average Cost Reduction",
+    "Faster Decision Making": "Faster Decision Making",
+    "Productivity Increase": "Productivity Increase",
+    "Project Success Rate": "Project Success Rate"
+  },
+  "benefitCards": {
+    "costReduction": "Optimize operations and reduce overhead with intelligent automation",
+    "fasterDecisions": "Real-time insights enable quick, data-driven business decisions",
+    "productivity": "Empower employees with AI tools that enhance their capabilities",
+    "successRate": "Our proven methodology delivers consistent, measurable results"
+  },
+  "useCases": {
+    "label": "Industries",
+    "title": "AI Solutions for Every Industry",
+    "description": "We've helped businesses across diverse sectors harness the power of AI to solve unique challenges."
+  },
+  "useCaseTitles": {
+    "Healthcare": "Healthcare",
+    "Finance": "Finance",
+    "Retail": "Retail",
+    "Manufacturing": "Manufacturing",
+    "Logistics": "Logistics",
+    "Customer Service": "Customer Service"
+  },
+  "useCaseCards": {
+    "healthcare": "Patient outcome prediction, diagnostic assistance, operational efficiency",
+    "finance": "Risk assessment, fraud detection, algorithmic trading, customer insights",
+    "retail": "Demand forecasting, personalized recommendations, inventory optimization",
+    "manufacturing": "Quality control, predictive maintenance, supply chain optimization",
+    "logistics": "Route optimization, fleet management, delivery prediction",
+    "customerService": "AI-powered chatbots, sentiment analysis, ticket routing"
+  },
+  "process": {
+    "label": "How It Works",
+    "title": "Your Path to AI Success",
+    "description": "Our proven methodology ensures smooth AI integration with measurable results at every stage."
+  },
+  "processTitles": {
+    "Discovery & Assessment": "Discovery & Assessment",
+    "Strategy & Planning": "Strategy & Planning",
+    "Implementation & Growth": "Implementation & Growth"
+  },
+  "processCards": {
+    "discovery": "We dive deep into your business to understand challenges, opportunities, and goals.",
+    "strategy": "Develop a customized AI roadmap with clear milestones, timelines, and success metrics.",
+    "implementation": "Execute the plan with continuous monitoring, optimization, and team training."
+  },
+  "contact": {
+    "label": "Contact Us",
+    "title": "Ready to Transform Your Business?",
+    "description": "Let's discuss how AI can revolutionize your operations. Fill out the form below and we'll get back to you within 24 hours.",
+    "name": "Full Name",
+    "namePlaceholder": "John Smith",
+    "email": "Email Address",
+    "emailPlaceholder": "john@company.com",
+    "company": "Company Name",
+    "companyOptional": "(optional)",
+    "companyPlaceholder": "Acme Corporation",
+    "message": "How Can We Help?",
+    "messageHint": "(min. 50 characters)",
+    "messagePlaceholder": "Tell us about your business challenges and how we can help...",
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "successTitle": "Message Sent Successfully!",
+    "successMessage": "Thank you for reaching out. Our team will contact you shortly to discuss your AI needs.",
+    "errorTitle": "Something Went Wrong",
+    "errorMessage": "Please try again or contact us directly at info@aihubnexus.com"
+  },
+  "footer": {
+    "description": "Transforming businesses through intelligent AI solutions. We help you harness the power of artificial intelligence to drive growth and efficiency.",
+    "quickLinks": "Quick Links",
+    "services": "Services",
+    "contact": "Contact",
+    "copyright": "All rights reserved."
+  }
+}

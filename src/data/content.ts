@@ -1,85 +1,85 @@
 export const services = [
   {
     icon: 'Brain',
-    title: 'AI Strategy & Roadmap',
-    description: 'We analyze your business processes and create a comprehensive AI adoption strategy that aligns with your goals and maximizes ROI.',
+    titleKey: 'AI Strategy & Roadmap',
+    descriptionKey: 'serviceCards.strategy',
   },
   {
     icon: 'Layers',
-    title: 'Custom AI Solutions',
-    description: 'Tailored machine learning models and AI systems designed specifically for your unique business challenges and requirements.',
+    titleKey: 'Custom AI Solutions',
+    descriptionKey: 'serviceCards.customSolutions',
   },
   {
     icon: 'BarChart',
-    title: 'Data Analytics & Insights',
-    description: 'Transform raw data into actionable insights with advanced analytics, predictive modeling, and real-time dashboards.',
+    titleKey: 'Data Analytics & Insights',
+    descriptionKey: 'serviceCards.analytics',
   },
   {
     icon: 'Bot',
-    title: 'Intelligent Automation',
-    description: 'Streamline operations with AI-powered automation that handles repetitive tasks, freeing your team for strategic work.',
+    titleKey: 'Intelligent Automation',
+    descriptionKey: 'serviceCards.automation',
   },
   {
     icon: 'Shield',
-    title: 'AI Security & Compliance',
-    description: 'Ensure your AI implementations meet industry regulations and security standards with our comprehensive audit and compliance services.',
+    titleKey: 'AI Security & Compliance',
+    descriptionKey: 'serviceCards.security',
   },
   {
     icon: 'GraduationCap',
-    title: 'Training & Enablement',
-    description: 'Equip your team with the knowledge and skills to leverage AI tools effectively through hands-on training programs.',
+    titleKey: 'Training & Enablement',
+    descriptionKey: 'serviceCards.training',
   },
 ]
 
 export const benefits = [
   {
     stat: '40%',
-    label: 'Average Cost Reduction',
-    description: 'Optimize operations and reduce overhead with intelligent automation',
+    labelKey: 'Average Cost Reduction',
+    descriptionKey: 'benefitCards.costReduction',
   },
   {
     stat: '3x',
-    label: 'Faster Decision Making',
-    description: 'Real-time insights enable quick, data-driven business decisions',
+    labelKey: 'Faster Decision Making',
+    descriptionKey: 'benefitCards.fasterDecisions',
   },
   {
     stat: '60%',
-    label: 'Productivity Increase',
-    description: 'Empower employees with AI tools that enhance their capabilities',
+    labelKey: 'Productivity Increase',
+    descriptionKey: 'benefitCards.productivity',
   },
   {
     stat: '95%+',
-    label: 'Project Success Rate',
-    description: 'Our proven methodology delivers consistent, measurable results',
+    labelKey: 'Project Success Rate',
+    descriptionKey: 'benefitCards.successRate',
   },
 ]
 
 export const useCases = [
-  { name: 'Healthcare', description: 'Patient outcome prediction, diagnostic assistance, operational efficiency' },
-  { name: 'Finance', description: 'Risk assessment, fraud detection, algorithmic trading, customer insights' },
-  { name: 'Retail', description: 'Demand forecasting, personalized recommendations, inventory optimization' },
-  { name: 'Manufacturing', description: 'Quality control, predictive maintenance, supply chain optimization' },
-  { name: 'Logistics', description: 'Route optimization, fleet management, delivery prediction' },
-  { name: 'Customer Service', description: 'AI-powered chatbots, sentiment analysis, ticket routing' },
+  { nameKey: 'Healthcare', descriptionKey: 'useCaseCards.healthcare' },
+  { nameKey: 'Finance', descriptionKey: 'useCaseCards.finance' },
+  { nameKey: 'Retail', descriptionKey: 'useCaseCards.retail' },
+  { nameKey: 'Manufacturing', descriptionKey: 'useCaseCards.manufacturing' },
+  { nameKey: 'Logistics', descriptionKey: 'useCaseCards.logistics' },
+  { nameKey: 'Customer Service', descriptionKey: 'useCaseCards.customerService' },
 ]
 
 export const process = [
   {
     step: 1,
-    title: 'Discovery & Assessment',
-    description: 'We dive deep into your business to understand challenges, opportunities, and goals.',
+    titleKey: 'Discovery & Assessment',
+    descriptionKey: 'processCards.discovery',
     icon: 'Search',
   },
   {
     step: 2,
-    title: 'Strategy & Planning',
-    description: 'Develop a customized AI roadmap with clear milestones, timelines, and success metrics.',
+    titleKey: 'Strategy & Planning',
+    descriptionKey: 'processCards.strategy',
     icon: 'Map',
   },
   {
     step: 3,
-    title: 'Implementation & Growth',
-    description: 'Execute the plan with continuous monitoring, optimization, and team training.',
+    titleKey: 'Implementation & Growth',
+    descriptionKey: 'processCards.implementation',
     icon: 'Rocket',
   },
 ]
@@ -117,9 +117,27 @@ export const trustedBy = [
 ]
 
 export const navigationLinks = [
-  { label: 'Services', href: '#services' },
-  { label: 'Why AI', href: '#benefits' },
-  { label: 'Industries', href: '#use-cases' },
-  { label: 'Process', href: '#process' },
-  { label: 'Contact', href: '#contact' },
+  { labelKey: 'nav.services', href: '#services' },
+  { labelKey: 'nav.whyAI', href: '#benefits' },
+  { labelKey: 'nav.industries', href: '#use-cases' },
+  { labelKey: 'nav.process', href: '#process' },
+  { labelKey: 'nav.contact', href: '#contact' },
 ]
+
+export const serviceTitles = {
+  'AI Strategy & Roadmap': 'serviceCards.strategy',
+  'Custom AI Solutions': 'serviceCards.customSolutions',
+  'Data Analytics & Insights': 'serviceCards.analytics',
+  'Intelligent Automation': 'serviceCards.automation',
+  'AI Security & Compliance': 'serviceCards.security',
+  'Training & Enablement': 'serviceCards.training',
+}
+
+export const useCaseTitles: Record<string, string> = {
+  'Healthcare': 'useCaseCards.healthcare',
+  'Finance': 'useCaseCards.finance',
+  'Retail': 'useCaseCards.retail',
+  'Manufacturing': 'useCaseCards.manufacturing',
+  'Logistics': 'useCaseCards.logistics',
+  'Customer Service': 'useCaseCards.customerService',
+}

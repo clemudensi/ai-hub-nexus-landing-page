@@ -1,8 +1,11 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Play } from 'lucide-react'
 import { Button } from '@/components/ui'
+import { useTranslation } from 'react-i18next'
 
 export function Hero() {
+  const { t } = useTranslation()
+
   return (
     <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden pt-20">
       {/* Animated Background */}
@@ -23,7 +26,7 @@ export function Hero() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 shadow-sm mb-8"
         >
           <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
-          <span className="text-sm text-slate-600">Transforming businesses with intelligent AI solutions</span>
+          <span className="text-sm text-slate-600">{t('hero.badge')}</span>
         </motion.div>
 
         <motion.h1
@@ -32,10 +35,10 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 leading-tight mb-6"
         >
-          Unlock the Power of{' '}
-          <span className="gradient-text">Artificial Intelligence</span>
+          {t('hero.title')}{' '}
+          <span className="gradient-text">{t('hero.titleHighlight')}</span>
           <br />
-          for Your Business
+          {t('hero.subtitle')}
         </motion.h1>
 
         <motion.p
@@ -44,7 +47,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 0.2 }}
           className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-10"
         >
-          We help businesses of all sizes integrate AI solutions that drive efficiency, reduce costs, and unlock new growth opportunities.
+          {t('hero.description')}
         </motion.p>
 
         <motion.div
@@ -55,14 +58,14 @@ export function Hero() {
         >
           <a href="#contact">
             <Button size="lg" className="gap-2">
-              Start Your AI Journey
+              {t('hero.cta')}
               <ArrowRight className="w-4 h-4" />
             </Button>
           </a>
           <a href="#services">
             <Button variant="secondary" size="lg" className="gap-2">
               <Play className="w-4 h-4" />
-              View Our Services
+              {t('hero.viewServices')}
             </Button>
           </a>
         </motion.div>

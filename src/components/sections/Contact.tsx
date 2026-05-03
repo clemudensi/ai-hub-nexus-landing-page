@@ -3,11 +3,13 @@ import { motion } from 'framer-motion'
 import { Send, CheckCircle, AlertCircle } from 'lucide-react'
 import { Section, Button } from '@/components/ui'
 import { useInView } from '@/hooks/useInView'
+import { useTranslation } from 'react-i18next'
 
 type FormStatus = 'idle' | 'submitting' | 'success' | 'error'
 
 export function Contact() {
   const { ref, isInView } = useInView(0.1)
+  const { t } = useTranslation()
   const [status, setStatus] = useState<FormStatus>('idle')
 
   const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
@@ -40,12 +42,12 @@ export function Contact() {
         className="max-w-2xl mx-auto"
       >
         <div className="text-center mb-12">
-          <span className="text-primary font-medium text-sm uppercase tracking-wider">Contact Us</span>
+          <span className="text-primary font-medium text-sm uppercase tracking-wider">{t('contact.label')}</span>
           <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">
-            Ready to Transform Your Business?
+            {t('contact.title')}
           </h2>
           <p className="text-slate-600 mt-4">
-            Let's discuss how AI can revolutionize your operations. Fill out the form below and we'll get back to you within 24 hours.
+            {t('contact.description')}
           </p>
         </div>
 
@@ -59,10 +61,10 @@ export function Contact() {
               <CheckCircle className="w-8 h-8 text-green-600" />
             </div>
             <h3 className="text-xl font-semibold text-slate-900 mb-2">
-              Message Sent Successfully!
+              {t('contact.successTitle')}
             </h3>
             <p className="text-slate-600">
-              Thank you for reaching out. Our team will contact you shortly to discuss your AI needs.
+              {t('contact.successMessage')}
             </p>
           </motion.div>
         ) : status === 'error' ? (
@@ -75,10 +77,10 @@ export function Contact() {
               <AlertCircle className="w-8 h-8 text-red-600" />
             </div>
             <h3 className="text-xl font-semibold text-slate-900 mb-2">
-              Something Went Wrong
+              {t('contact.errorTitle')}
             </h3>
             <p className="text-slate-600">
-              Please try again or contact us directly at info@aihubnexus.com
+              {t('contact.errorMessage')}
             </p>
           </motion.div>
         ) : (
@@ -86,7 +88,7 @@ export function Contact() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-slate-700 mb-2">
-                  Full Name
+                  {t('contact.name')}
                 </label>
                 <input
                   type="text"
@@ -94,12 +96,12 @@ export function Contact() {
                   name="name"
                   required
                   className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
-                  placeholder="John Smith"
+                  placeholder={t('contact.namePlaceholder')}
                 />
               </div>
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-2">
-                  Email Address
+                  {t('contact.email')}
                 </label>
                 <input
                   type="email"
@@ -107,27 +109,27 @@ export function Contact() {
                   name="email"
                   required
                   className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
-                  placeholder="john@company.com"
+                  placeholder={t('contact.emailPlaceholder')}
                 />
               </div>
             </div>
 
             <div>
               <label htmlFor="company" className="block text-sm font-medium text-slate-700 mb-2">
-                Company Name <span className="text-slate-400">(optional)</span>
+                {t('contact.company')} <span className="text-slate-400">{t('contact.companyOptional')}</span>
               </label>
               <input
                 type="text"
                 id="company"
                 name="company"
                 className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
-                placeholder="Acme Corporation"
+                placeholder={t('contact.companyPlaceholder')}
               />
             </div>
 
             <div>
               <label htmlFor="message" className="block text-sm font-medium text-slate-700 mb-2">
-                How Can We Help? <span className="text-slate-400">(min. 50 characters)</span>
+                {t('contact.message')} <span className="text-slate-400">{t('contact.messageHint')}</span>
               </label>
               <textarea
                 id="message"
@@ -136,7 +138,7 @@ export function Contact() {
                 minLength={50}
                 rows={4}
                 className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors resize-none"
-                placeholder="Tell us about your business challenges and how we can help..."
+                placeholder={t('contact.messagePlaceholder')}
               />
             </div>
 
@@ -149,12 +151,12 @@ export function Contact() {
               {status === 'submitting' ? (
                 <>
                   <span className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                  Sending...
+                  {t('contact.sending')}
                 </>
               ) : (
                 <>
                   <Send className="w-4 h-4" />
-                  Send Message
+                  {t('contact.submit')}
                 </>
               )}
             </Button>
